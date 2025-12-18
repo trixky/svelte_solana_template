@@ -1,5 +1,1 @@
-<script lang="ts">
-	import { resolve } from '$app/paths';
-</script>
-
-<a href={resolve('/demo/paraglide')}>paraglide</a>
+<h1>Demo</h1>
