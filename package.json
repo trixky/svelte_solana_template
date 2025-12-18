@@ -45,6 +45,7 @@
 		"@solana/web3.js": "^1.98.4",
 		"@svelte-on-solana/wallet-adapter-core": "^1.0.11-alpha.0",
 		"@svelte-on-solana/wallet-adapter-ui": "^1.0.21-alpha.0",
+		"async_hooks": "^1.0.0",
 		"react": "^19.2.3",
 		"react-dom": "^19.2.3",
 		"wrangler": "^4.55.0"
